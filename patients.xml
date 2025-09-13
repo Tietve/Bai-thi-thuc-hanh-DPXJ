@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<patients>
+    <patients>
+        <id>1</id>
+        <fullname>Larry Ellison</fullname>
+        <weight>70</weight>
+        <height>1.75</height>
+        <bloodType>65</bloodType>
+        <gender>true</gender>
+        <birthDate>1998-12-25</birthDate>
+    </patients>
+    <patients>
+        <id>2</id>
+        <fullname>Jane Doe</fullname>
+        <weight>55</weight>
+        <height>1.65</height>
+        <bloodType>79</bloodType>
+        <gender>false</gender>
+        <birthDate>2000-05-20</birthDate>
+    </patients>
+    <patients>
+        <id>3</id>
+        <fullname>Bob Stone</fullname>
+        <weight>80</weight>
+        <height>1.8</height>
+        <bloodType>66</bloodType>
+        <gender>true</gender>
+        <birthDate>1995-01-15</birthDate>
+    </patients>
+</patients>
